@@ -10,7 +10,6 @@ body {
   transition: background-color 0.3s ease, color 0.3s ease;
 }
 
-/* Navbar/header section */
 header {
   background-color: #3a3a3a;
   padding: 10px 0;
@@ -30,7 +29,6 @@ header button {
   margin-left: 5px;
 }
 
-/* Factorial calculator section */
 main {
   flex: 1;
   display: flex;
@@ -65,7 +63,6 @@ main {
   font-size: 1.2rem;
 }
 
-/* Footer */
 footer {
   background-color: #3a3a3a;
   color: #fff;
@@ -74,7 +71,6 @@ footer {
   font-size: 0.9rem;
 }
 
-/* Light mode */
 .light-mode {
   background-color: #f8f9fa;
   color: #000;
