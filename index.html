@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Raish Mulmi Midterm</title>
+
+  <link rel="stylesheet" href="node_modules/bootstrap/dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body class="bg-dark text-light">
+
+  <header class="light-gray-header mb-5">
+    <div class="container py-3 d-flex justify-content-between align-items-center flex-nowrap">
+      
+      <!-- Left side links -->
+      <nav class="d-flex align-items-center gap-4 m-0">
+        <a href="#" class="nav-link text-light p-0">HTML5</a>
+        <a href="#" class="nav-link text-light p-0">JavaScript</a>
+        <a href="#" class="nav-link text-light p-0">CSS</a>
+      </nav>
+
+      <!-- Right side buttons -->
+      <div class="d-flex align-items-center gap-2 m-0">
+        <button class="btn btn-secondary btn-sm" data-bs-theme-value="dark">Dark</button>
+        <button class="btn btn-light btn-sm" data-bs-theme-value="light">Light</button>
+        <button class="btn btn-outline-light btn-sm">Contact Me</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container text-center">
+    <h5 class="mb-3">Factorial calculator</h5>
+    <p>n! = 1 × 2 × 3 ... × n</p>
+    <p>e.g. 5! = 120</p>
+
+    <div class="mx-auto mt-4" style="max-width: 400px;">
+      <input type="number" id="numberInput" class="form-control mb-3 text-center" placeholder="Enter a number" />
+      <div id="output" class="output-screen text-center p-3 mb-3">Output will be displayed here...</div>
+      <button class="btn btn-secondary w-100" onclick="calculateFactorial()">Enter</button>
+    </div>
+  </main>
+
+  <footer class="light-gray-header text-center py-2 mt-5">
+    Raish Mulmi Midterm © 2025
+  </footer>
+
+  <script src="node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

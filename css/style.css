@@ -1,0 +1,94 @@
+body {
+  background-color: #1c1f24;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Navbar/header section */
+header {
+  background-color: #3a3a3a;
+  padding: 10px 0;
+}
+
+header .nav-link {
+  color: red;
+  font-weight: bold;
+  margin-right: 10px;
+  text-decoration: none;
+}
+header .nav-link:hover {
+  text-decoration: underline;
+}
+
+header button {
+  margin-left: 5px;
+}
+
+/* Factorial calculator section */
+main {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.calculator {
+  background-color: #2b2f36;
+  border-radius: 10px;
+  padding: 30px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+}
+
+.calculator input {
+  background-color: #1c1f24;
+  color: #fff;
+  border: 1px solid #555;
+  padding: 10px;
+  width: 100%;
+  text-align: center;
+  border-radius: 5px;
+}
+
+.output-screen {
+  background-color: #3a2f00;
+  color: white;
+  padding: 15px;
+  border-radius: 5px;
+  margin-top: 10px;
+  text-align: center;
+  font-size: 1.2rem;
+}
+
+/* Footer */
+footer {
+  background-color: #3a3a3a;
+  color: #fff;
+  text-align: center;
+  padding: 8px;
+  font-size: 0.9rem;
+}
+
+/* Light mode */
+.light-mode {
+  background-color: #f8f9fa;
+  color: #000;
+}
+.light-mode header {
+  background-color: #e9ecef;
+}
+.light-mode .calculator {
+  background-color: #fff;
+  color: #000;
+}
+.light-mode .output-screen {
+  background-color: #fff8dc;
+  color: #000;
+}
+
+/*# sourceMappingURL=style.css.map */
